@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raka Studio</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+:root { --black: #0d0d0d; --white: #ffffff; --mid: #888; --rule: #d0d0d0; }
+
+body {
+  font-family: 'Epilogue', sans-serif;
+  background: var(--white);
+  color: var(--black);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+}
+
+.logo-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 56px;
+  text-decoration: none;
+  color: var(--black);
+}
+.logo-mark {
+  display: flex;
+  align-items: flex-end;
+  gap: 7px;
+}
+.logo-bars {
+  display: flex;
+  gap: 4px;
+  align-items: flex-end;
+  padding-bottom: 3px;
+}
+.logo-bars b {
+  display: block;
+  width: 7px;
+  background: var(--black);
+}
+.logo-bars b:nth-child(1) { height: 14px; }
+.logo-bars b:nth-child(2) { height: 26px; }
+.logo-bars b:nth-child(3) { height: 20px; }
+.logo-text {
+  font-family: 'Epilogue', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+.logo-sub {
+  font-family: 'Epilogue', sans-serif;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--mid);
+  padding-left: 30px;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 320px;
+}
+
+.link-btn {
+  display: block;
+  width: 100%;
+  padding: 18px 24px;
+  border: 1px solid var(--black);
+  text-decoration: none;
+  color: var(--black);
+  font-family: 'Epilogue', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  text-align: center;
+  transition: background 0.2s, color 0.2s;
+}
+.link-btn:hover {
+  background: var(--black);
+  color: var(--white);
+}
+</style>
+</head>
+<body>
+
+<a class="logo-wrap" href="https://rakastudio.com/">
+  <div class="logo-mark">
+    <div class="logo-bars">
+      <b></b><b></b><b></b>
+    </div>
+    <span class="logo-text">RAKA</span>
+  </div>
+  <div class="logo-sub">Studio</div>
+</a>
+
+<div class="links">
+  <a class="link-btn" href="https://www.instagram.com/rakastudio.official/" target="_blank" rel="noopener">Instagram</a>
+  <a class="link-btn" href="https://rakastudio.com/#contact">Contact Us</a>
+</div>
+
+</body>
+</html>
